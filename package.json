@@ -1,0 +1,8 @@
+{
+  "name": "amrpere-bot",
+  "version": "1.0.0",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-cron": "^3.0.3", "twilio": "^5.0.0" }
+}
